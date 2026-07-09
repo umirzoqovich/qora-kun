@@ -1,0 +1,1 @@
+print("Qora kun")
